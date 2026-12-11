@@ -187,7 +187,7 @@ html.js .rv.in{opacity:1;transform:none}
   <div class="wrap" style="position:relative">
     <span class="kick"><i></i>Research · 2026</span>
     <h1>Evaluating <em>LLM agents</em> on checkable code.</h1>
-    <p class="lede">Two papers, both under double-blind review. Each studies LLM agents in a setting where correctness can be checked by a machine, and reports controlled comparisons rather than single runs.</p>
+    <p class="lede">Two papers: AEGIS is submitted to DAC 2027, and MutaSVA is a work in progress. Each studies LLM agents in a setting where correctness can be checked by a machine, and reports controlled comparisons rather than single runs.</p>
 
     <div class="stats rv">
       <div class="stat"><div class="t">AEGIS</div><div class="n" data-count="15" data-suf="%">0</div><div class="d">of a reproduced state-of-the-art agent's equivalence-verified changes on multi-clock designs were CDC-unsafe</div></div>
@@ -197,15 +197,15 @@ html.js .rv.in{opacity:1;transform:none}
     </div>
 
     <div class="thesis rv">
-      <a class="tcard" href="#aegis" style="text-decoration:none"><span class="tag">Paper 1 · AEGIS</span><h3>AEGIS: CDC-Safe Agentic Timing Optimization of Multi-Clock RTL</h3><p>An LLM agent that optimises hardware code for timing, with deterministic guardrails for clock-domain crossings that equivalence checking cannot see.</p></a>
-      <a class="tcard" href="#mutasva" style="text-decoration:none"><span class="tag b">Paper 2 · MutaSVA</span><h3>Do Distinguishing Traces Help RTL Assertion Synthesis? A Controlled Audit</h3><p>Whether counterexample feedback improves LLM-written assertions beyond placebo feedback and budget-matched resampling.</p></a>
+      <a class="tcard" href="#aegis" style="text-decoration:none"><span class="tag">Paper 1 · AEGIS · Submitted to DAC 2027</span><h3>AEGIS: CDC-Safe Agentic Timing Optimization of Multi-Clock RTL</h3><p>An LLM agent that optimises hardware code for timing, with deterministic guardrails for clock-domain crossings that equivalence checking cannot see.</p></a>
+      <a class="tcard" href="#mutasva" style="text-decoration:none"><span class="tag b">Paper 2 · MutaSVA · Work in progress</span><h3>Do Distinguishing Traces Help RTL Assertion Synthesis? A Controlled Audit</h3><p>Whether counterexample feedback improves LLM-written assertions beyond placebo feedback and budget-matched resampling.</p></a>
     </div>
   </div>
 </header>
 
 <!-- ===================== AEGIS ===================== -->
 <section class="s" id="aegis"><div class="wrap">
-  <div class="eyebrow rv">Paper 1 · AEGIS</div>
+  <div class="eyebrow rv">Paper 1 · AEGIS · Submitted to DAC 2027</div>
   <h2 class="rv">AEGIS: CDC-safe agentic timing optimization</h2>
   <p class="sub rv">LLM agents can now rewrite chip-design code so it runs faster. Each rewrite is approved only if automated proofs say it behaves the same as before. Those proofs have a blind spot for designs with more than one clock. I reproduced a state-of-the-art agent (Dr. RTL) in an open-source flow, measured how often unsafe changes got through, and built an agent that blocks them.</p>
 
@@ -271,7 +271,7 @@ html.js .rv.in{opacity:1;transform:none}
 
 <!-- ===================== MutaSVA ===================== -->
 <section class="s" id="mutasva"><div class="wrap">
-  <div class="eyebrow rv">Paper 2 · MutaSVA</div>
+  <div class="eyebrow rv">Paper 2 · MutaSVA · Work in progress</div>
   <h2 class="rv">MutaSVA: do distinguishing traces help?</h2>
   <p class="sub rv">LLMs write automated checks that should catch bugs in code. A popular idea is to show the model the exact case it missed and let it improve. I tested that idea with a control group, placebo feedback, and equal budgets for every arm.</p>
 
@@ -330,12 +330,12 @@ html.js .rv.in{opacity:1;transform:none}
 <footer><div class="wrap">
   <div class="eyebrow">Contact</div>
   
-  <p class="sub" style="margin:18px 0 0">Hari Bhaskaran · BITS Pilani, Goa. Both papers are under double-blind review; PDFs and code are available on request.</p>
+  <p class="sub" style="margin:18px 0 0">Hari Bhaskaran · BITS Pilani, Goa. AEGIS is submitted to DAC 2027 (double-blind review); MutaSVA is a work in progress. Drafts and code are available on request.</p>
   <div class="fl">
     <a class="btn" href="mailto:haribhaskaran.19@gmail.com">Email</a>
     <a class="btn" href="https://www.linkedin.com/in/hari-bhaskaran-k" target="_blank" rel="noopener">LinkedIn</a>
   </div>
-  <p class="small">All figures are taken from the submitted manuscripts. Means are per-design averages; failed or unproven results count as zero gain. Paper 1 compares against a reproduction of Dr. RTL (Fang et al., 2026) in an open-source flow, not its published numbers.</p>
+  <p class="small">Figures are taken from the AEGIS submission and the current MutaSVA draft. Means are per-design averages; failed or unproven results count as zero gain. Paper 1 compares against a reproduction of Dr. RTL (Fang et al., 2026) in an open-source flow, not its published numbers.</p>
 </div></footer>
 
 <script>
